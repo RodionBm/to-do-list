@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyToDoList</title>
+    <link href="./output.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+    <link rel="icon" href="images/to-do-list.png">
+</head>
+<body class="bg-white flex items-center justify-center p-6">
+    <div style="border: groove;" class="border-[10px] max-w-md bg-gray-400 rounded-xl py-7">
+        <h1 class="text-blue-500 font-bold text-5xl md:text-6xl">My To-Do List</h1>
+        <div>
+            <input type="text" id="input" class="w-[140px] box-border border-[2px] border-[#ccc] border-solid rounded-2xl" placeholder="Your new item">
+            <button onclick="addNewElement()" class="bg-blue-400 text-white rounded-2xl mt-3 px-6">Add</button>
+        </div>
+        <ul id="task-list" class="space-y-2"></ul>
+    </div>
+</body>
+</html>
