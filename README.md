@@ -7,25 +7,29 @@ A simple to-do list web app built with HTML, JavaScript and **Tailwind CSS**.
 ## Features
 
 - **Add tasks**: type a task and press **Enter** or click **Add**. Empty input is ignored.
-- **Mark as done**: click a task to cross it out; click it again to undo.
-- **Delete tasks**: click **×** next to a task to remove it.
+- **Mark as done**: click a task or its circle to tick it off; click again to undo.
+- **Delete tasks**: click the trash icon next to a task.
+- **Progress**: a counter ("2 of 4 done") and a progress bar show how far you are.
+- **Clear completed**: remove all finished tasks in one click.
 - **Saved automatically**: tasks are stored in your browser (`localStorage`),
   so they are still there after you reload or come back later.
 - Works with the keyboard and screen readers; task text is shown exactly as typed.
-- Responsive card layout styled with Tailwind utility classes.
+- Clean card design on a soft gradient, with an empty-state message;
+  responsive on phones and desktops.
 
 ## Built with
 
 - HTML5
 - Vanilla JavaScript (`script.js`), no frameworks
+- [Poppins](https://fonts.google.com/specimen/Poppins) font from Google Fonts
 - [Tailwind CSS v4](https://tailwindcss.com), compiled into `output.css`
 
 ## Project structure
 
 ```
-index.html   page layout: input, Add button, task list
-script.js    add / mark done / delete logic and saving to localStorage
-input.css    Tailwind source (just `@import "tailwindcss";`)
+index.html   page layout: header, progress bar, form, task list, footer
+script.js    add / tick off / delete / clear logic, progress, localStorage
+input.css    Tailwind source: imports Tailwind and sets the font
 output.css   compiled stylesheet used by the page
 images/      app icon (favicon)
 ```
