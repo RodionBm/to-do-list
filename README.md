@@ -2,13 +2,16 @@
 
 A simple to-do list web app built with HTML, JavaScript and **Tailwind CSS**.
 
-🔗 **Live demo:** https://rodionbm.github.io/to-do-list/
+**Live demo:** https://rodionbm.github.io/to-do-list/
 
 ## Features
 
-- **Add tasks**: type a task and click **Add**. Empty input is ignored.
+- **Add tasks**: type a task and press **Enter** or click **Add**. Empty input is ignored.
 - **Mark as done**: click a task to cross it out; click it again to undo.
 - **Delete tasks**: click **×** next to a task to remove it.
+- **Saved automatically**: tasks are stored in your browser (`localStorage`),
+  so they are still there after you reload or come back later.
+- Works with the keyboard and screen readers; task text is shown exactly as typed.
 - Responsive card layout styled with Tailwind utility classes.
 
 ## Built with
@@ -21,7 +24,7 @@ A simple to-do list web app built with HTML, JavaScript and **Tailwind CSS**.
 
 ```
 index.html   page layout: input, Add button, task list
-script.js    add / mark done / delete logic
+script.js    add / mark done / delete logic and saving to localStorage
 input.css    Tailwind source (just `@import "tailwindcss";`)
 output.css   compiled stylesheet used by the page
 images/      app icon (favicon)
